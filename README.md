@@ -1,4 +1,4 @@
-# Android device tree for ZYB ZPD1202 (tb8788p1_64_wifi_k419)
+# TWRP device tree for ZYB ZPD1202 (tb8788p1_64_wifi_k419)
 
 ```
 #
