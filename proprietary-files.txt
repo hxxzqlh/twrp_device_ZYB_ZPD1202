@@ -1,2 +1,0 @@
-# Proprietary files list for ZYB ZPD1202
-# (empty for TWRP-only build; vendor blobs are not needed to build recovery)
